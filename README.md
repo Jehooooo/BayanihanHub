@@ -88,3 +88,4 @@ The key is loaded through Vite's environment-variable system rather than being h
 - **2026-11-16** — Internal maintenance: routine repository maintenance.
 - **2026-11-19** — Internal maintenance: periodic documentation upkeep.
 - **2026-11-28** — Internal maintenance: routine documentation upkeep.
+- **2026-11-29** — Internal maintenance: periodic documentation upkeep.
