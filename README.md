@@ -115,3 +115,4 @@ The key is loaded through Vite's environment-variable system rather than being h
 - **2026-12-29** — Internal maintenance: routine documentation upkeep.
 - **2026-12-30** — Internal maintenance: reviewed project documentation and contributor guidance.
 - **2026-12-31** — Internal maintenance: year-end documentation review and contributor guidance check.
+- **2027-01-01** — Internal maintenance: new-year documentation review and contributor guidance check.
